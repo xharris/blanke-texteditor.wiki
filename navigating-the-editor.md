@@ -4,7 +4,7 @@
 
 **search bar**
 
-The blue bar at the top is used for finding/opening files and running commands. It's one of my favorite parts of this text editor.
+The blue bar at the top is used for finding/opening files and running commands (explained later). It's one of my favorite parts of this text editor.
 
 ``` / ```
 Typing a slash lets you look for a file in your current project. A suggestion box opens up suggesting files as you type. Long path names may cause slight lag in the input box on lower-end laptops.
