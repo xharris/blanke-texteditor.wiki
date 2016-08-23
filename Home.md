@@ -5,7 +5,7 @@ The goal of this text editor is to create a distraction-free coding environment 
 
 
 ### Getting Started
-1. navigating the editor
+1. [navigating the editor](https://github.com/xharris/blanke/wiki/navigating-the-editor)
 2. projects and files
 
 ### Search Bar Things
