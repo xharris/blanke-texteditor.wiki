@@ -10,7 +10,7 @@ The goal of this text editor is to create a distraction-free coding environment 
 
 ### Search Bar Things
 1. file search
-2. commands
+2. [commands](https://github.com/xharris/blanke/wiki/commands)
 
 ### Built-in Features
 1. Hex Color Palette
