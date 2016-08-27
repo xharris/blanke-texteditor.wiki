@@ -20,7 +20,7 @@ The goal of this text editor is to create a distraction-free coding environment 
 3. Local HTTP Server
 4. Markdown Preview
 5. Sticky Note
-6. Grep (WIP)
+6. Simple Grep
 
 ### Plugins
 1. making plugins
