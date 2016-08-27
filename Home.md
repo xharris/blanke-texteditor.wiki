@@ -25,3 +25,5 @@ The goal of this text editor is to create a distraction-free coding environment 
 ### Plugins
 1. making plugins
 2. BlankE API
+
+* Credits
