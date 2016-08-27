@@ -12,6 +12,8 @@ The goal of this text editor is to create a distraction-free coding environment 
 1. file search
 2. [commands](https://github.com/xharris/blanke/wiki/commands)
 
+
+## TO BE DOCUMENTED SOON
 ### Built-in Features
 1. Hex Color Palette
 2. Command Saver
@@ -20,6 +22,6 @@ The goal of this text editor is to create a distraction-free coding environment 
 5. Sticky Note
 6. Grep (WIP)
 
-### TO BE DOCUMENTED SOON
+### Plugins
 1. making plugins
 2. BlankE API
