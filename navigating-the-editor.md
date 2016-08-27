@@ -1,6 +1,6 @@
 ## navigating the editor
 
-![screenshot of BlankE](https://github.com/xharris/blanke/tree/master/wiki/navigation1.jpg)
+![screenshot of BlankE](https://github.com/xharris/blanke/blob/master/wiki/navigate1.JPG)
 
 **search bar**
 
